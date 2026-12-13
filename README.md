@@ -41,6 +41,22 @@ blanket discounting loses revenue. Details and caveats follow.
    you then measure against. The monitoring agent gives a random 10% of zone-hours a randomised ±10% price nudge and
    learns only from those. In my tests, learning from all repriced hours left the belief stuck near −0.2 to −0.5 when the truth was −0.8, while the holdout version recovered it.
 
+## Key figures
+
+![Mean utilisation by hour and weekday](outputs/figures/03_hour_by_weekday_heatmap.png)
+*Demand is highest overnight (00:00 to 07:00), not in the evening.*
+
+![Day-ahead forecast vs actual](outputs/figures/07_forecast_vs_actual.png)
+*City-wide load, one untouched test week: day-ahead forecast against actual.*
+
+![Policy comparison](outputs/figures/09_policy_comparison.png)
+*Simulated outcomes against the Rs 15 fixed tariff. Queue-proxy bars are clipped at -60% for readability (true values are printed on the bars).*
+
+![Monitoring agent learning the price sensitivity](outputs/figures/11_monitoring_learning.png)
+*The monitoring agent's belief about price sensitivity (blue) moving towards the true value (red dashed) from three different wrong starting points; the static agent (grey) never moves.*
+
+All twelve figures are in `outputs/figures/`.
+
 ## The three agents
 
 | Agent | Module | What it does |
