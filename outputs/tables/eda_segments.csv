@@ -1,0 +1,276 @@
+zone,cluster,segment
+102,2,mixed / evening
+104,2,mixed / evening
+105,2,mixed / evening
+106,2,mixed / evening
+107,2,mixed / evening
+108,1,overnight-heavy
+109,2,mixed / evening
+110,2,mixed / evening
+111,2,mixed / evening
+115,2,mixed / evening
+123,2,mixed / evening
+124,1,overnight-heavy
+202,2,mixed / evening
+204,0,daytime public
+205,2,mixed / evening
+206,0,daytime public
+208,2,mixed / evening
+212,2,mixed / evening
+213,2,mixed / evening
+214,1,overnight-heavy
+215,0,daytime public
+216,2,mixed / evening
+217,0,daytime public
+223,2,mixed / evening
+224,2,mixed / evening
+225,2,mixed / evening
+226,0,daytime public
+227,2,mixed / evening
+235,1,overnight-heavy
+307,2,mixed / evening
+309,2,mixed / evening
+310,1,overnight-heavy
+311,1,overnight-heavy
+316,2,mixed / evening
+320,0,daytime public
+321,0,daytime public
+322,2,mixed / evening
+323,0,daytime public
+324,0,daytime public
+325,0,daytime public
+326,0,daytime public
+328,1,overnight-heavy
+329,2,mixed / evening
+330,2,mixed / evening
+331,1,overnight-heavy
+332,0,daytime public
+333,2,mixed / evening
+335,2,mixed / evening
+340,2,mixed / evening
+343,0,daytime public
+346,2,mixed / evening
+347,0,daytime public
+348,1,overnight-heavy
+406,2,mixed / evening
+408,1,overnight-heavy
+501,2,mixed / evening
+502,1,overnight-heavy
+506,2,mixed / evening
+508,2,mixed / evening
+511,2,mixed / evening
+512,1,overnight-heavy
+513,1,overnight-heavy
+516,2,mixed / evening
+519,2,mixed / evening
+520,0,daytime public
+522,1,overnight-heavy
+525,1,overnight-heavy
+526,1,overnight-heavy
+527,1,overnight-heavy
+528,2,mixed / evening
+529,2,mixed / evening
+552,1,overnight-heavy
+553,2,mixed / evening
+558,1,overnight-heavy
+559,0,daytime public
+568,0,daytime public
+570,1,overnight-heavy
+575,1,overnight-heavy
+576,1,overnight-heavy
+577,1,overnight-heavy
+578,1,overnight-heavy
+580,1,overnight-heavy
+582,2,mixed / evening
+584,1,overnight-heavy
+585,2,mixed / evening
+587,1,overnight-heavy
+588,1,overnight-heavy
+589,2,mixed / evening
+592,1,overnight-heavy
+594,1,overnight-heavy
+595,1,overnight-heavy
+596,2,mixed / evening
+598,1,overnight-heavy
+601,1,overnight-heavy
+628,1,overnight-heavy
+631,0,daytime public
+632,1,overnight-heavy
+633,1,overnight-heavy
+637,1,overnight-heavy
+638,1,overnight-heavy
+643,2,mixed / evening
+644,1,overnight-heavy
+647,0,daytime public
+651,0,daytime public
+655,0,daytime public
+656,1,overnight-heavy
+659,0,daytime public
+681,1,overnight-heavy
+682,1,overnight-heavy
+686,0,daytime public
+687,1,overnight-heavy
+690,1,overnight-heavy
+691,1,overnight-heavy
+693,0,daytime public
+698,1,overnight-heavy
+699,1,overnight-heavy
+700,1,overnight-heavy
+701,2,mixed / evening
+703,1,overnight-heavy
+704,1,overnight-heavy
+705,2,mixed / evening
+706,2,mixed / evening
+708,1,overnight-heavy
+709,1,overnight-heavy
+710,2,mixed / evening
+711,1,overnight-heavy
+712,2,mixed / evening
+715,1,overnight-heavy
+716,1,overnight-heavy
+718,2,mixed / evening
+719,1,overnight-heavy
+724,2,mixed / evening
+728,1,overnight-heavy
+729,1,overnight-heavy
+731,2,mixed / evening
+732,0,daytime public
+733,1,overnight-heavy
+737,2,mixed / evening
+741,2,mixed / evening
+744,1,overnight-heavy
+745,1,overnight-heavy
+746,1,overnight-heavy
+751,1,overnight-heavy
+771,1,overnight-heavy
+773,1,overnight-heavy
+775,2,mixed / evening
+777,2,mixed / evening
+781,2,mixed / evening
+783,2,mixed / evening
+790,1,overnight-heavy
+792,2,mixed / evening
+795,1,overnight-heavy
+799,1,overnight-heavy
+802,0,daytime public
+804,1,overnight-heavy
+805,0,daytime public
+809,1,overnight-heavy
+832,1,overnight-heavy
+842,1,overnight-heavy
+844,1,overnight-heavy
+848,0,daytime public
+849,1,overnight-heavy
+851,1,overnight-heavy
+852,1,overnight-heavy
+855,1,overnight-heavy
+858,2,mixed / evening
+862,1,overnight-heavy
+881,1,overnight-heavy
+882,1,overnight-heavy
+883,1,overnight-heavy
+887,1,overnight-heavy
+888,1,overnight-heavy
+890,1,overnight-heavy
+891,2,mixed / evening
+893,2,mixed / evening
+895,1,overnight-heavy
+897,2,mixed / evening
+900,1,overnight-heavy
+901,0,daytime public
+902,2,mixed / evening
+903,1,overnight-heavy
+904,1,overnight-heavy
+937,0,daytime public
+943,1,overnight-heavy
+958,0,daytime public
+965,1,overnight-heavy
+966,1,overnight-heavy
+967,1,overnight-heavy
+969,1,overnight-heavy
+972,1,overnight-heavy
+974,1,overnight-heavy
+975,1,overnight-heavy
+977,1,overnight-heavy
+979,2,mixed / evening
+981,1,overnight-heavy
+982,2,mixed / evening
+983,1,overnight-heavy
+984,2,mixed / evening
+986,1,overnight-heavy
+987,0,daytime public
+988,1,overnight-heavy
+989,1,overnight-heavy
+991,1,overnight-heavy
+996,1,overnight-heavy
+998,1,overnight-heavy
+1000,1,overnight-heavy
+1009,1,overnight-heavy
+1011,1,overnight-heavy
+1015,1,overnight-heavy
+1026,1,overnight-heavy
+1029,2,mixed / evening
+1031,2,mixed / evening
+1043,1,overnight-heavy
+1049,1,overnight-heavy
+1060,2,mixed / evening
+1061,2,mixed / evening
+1062,0,daytime public
+1066,1,overnight-heavy
+1067,1,overnight-heavy
+1068,2,mixed / evening
+1071,1,overnight-heavy
+1072,0,daytime public
+1074,1,overnight-heavy
+1075,1,overnight-heavy
+1076,2,mixed / evening
+1081,2,mixed / evening
+1082,0,daytime public
+1083,1,overnight-heavy
+1085,2,mixed / evening
+1087,2,mixed / evening
+1088,0,daytime public
+1090,2,mixed / evening
+1092,2,mixed / evening
+1094,1,overnight-heavy
+1095,1,overnight-heavy
+1096,2,mixed / evening
+1098,1,overnight-heavy
+1099,1,overnight-heavy
+1100,2,mixed / evening
+1102,2,mixed / evening
+1104,2,mixed / evening
+1106,2,mixed / evening
+1107,2,mixed / evening
+1109,2,mixed / evening
+1110,1,overnight-heavy
+1111,2,mixed / evening
+1112,1,overnight-heavy
+1113,2,mixed / evening
+1114,0,daytime public
+1115,2,mixed / evening
+1119,0,daytime public
+1120,2,mixed / evening
+1121,2,mixed / evening
+1124,2,mixed / evening
+1125,2,mixed / evening
+1126,0,daytime public
+1130,2,mixed / evening
+1134,2,mixed / evening
+1135,2,mixed / evening
+1137,2,mixed / evening
+1138,2,mixed / evening
+1143,1,overnight-heavy
+1144,1,overnight-heavy
+1149,2,mixed / evening
+1154,2,mixed / evening
+1156,1,overnight-heavy
+1159,2,mixed / evening
+1162,1,overnight-heavy
+1163,2,mixed / evening
+1164,1,overnight-heavy
+1166,1,overnight-heavy
+1167,1,overnight-heavy
+1168,1,overnight-heavy
+1172,0,daytime public
+1173,1,overnight-heavy
