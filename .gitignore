@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
+models/
+*.joblib
+sample_history.csv
+forecast.csv

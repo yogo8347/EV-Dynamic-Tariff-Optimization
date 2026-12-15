@@ -46,9 +46,12 @@ def zone_stats(panel: pd.DataFrame) -> pd.DataFrame:
     })
 
 
-def make_features(panel: pd.DataFrame, horizon: int = 24) -> pd.DataFrame:
-    """Zone-hour feature table for a given forecast horizon (all lags >= horizon)."""
-    zs = zone_stats(panel)
+def make_features(panel: pd.DataFrame, horizon: int = 24, zs: pd.DataFrame | None = None) -> pd.DataFrame:
+    """Zone-hour feature table for a given forecast horizon (all lags >= horizon).
+
+    ``zs`` are the per-zone descriptors; by default they are computed from the train period of ``panel``. A
+    deployed model passes the descriptors it was trained with, so new data never changes them."""
+    zs = zone_stats(panel) if zs is None else zs
     p = panel.merge(zs[["vol_mean", "util_mean", "util_ceiling"]], left_on="zone", right_index=True)
     p["volnorm"] = p["volume"] / p["vol_mean"]
     h = horizon

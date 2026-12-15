@@ -39,5 +39,7 @@ SHIFT_SHARE_GRID = (0.0, 0.3, 0.6)            # share of surge-displaced demand 
 DEFAULT_SHIFT_SHARE = 0.3
 
 # Congestion guard for discounts: no discount where same-hour occupancy yesterday / last week would exceed this
-# share of piles after the demand response (chosen from a small sweep, see outputs/tables/sensitivity_guard.csv).
-OCC_CAP = 0.40
+# share of piles after the demand response. Chosen on the VALIDATION month (scripts/validate.py, with forecasts from
+# models that never saw it), highest revenue gain among caps with no kWh loss > 3% and a non-increasing queue:
+# see outputs/tables/validation_cap_choice.csv. The first published version used 0.40, picked on the test month.
+OCC_CAP = 0.30
